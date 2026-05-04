@@ -1,0 +1,91 @@
+
+/* Basic page setup */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+}
+
+/* Section */
+.pricing {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.pricing h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.pricing p {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+/* Cards layout */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Single card */
+.card {
+    background: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Highlight card */
+.highlight {
+    border: 2px solid #4f46e5;
+    transform: scale(1.05);
+}
+
+/* Title */
+.card h2 {
+    text-transform: capitalize;
+    margin-bottom: 10px;
+}
+
+/* Price */
+.card h3 {
+    font-size: 26px;
+    margin: 10px 0;
+}
+
+.card h3 span {
+    font-size: 14px;
+    color: #777;
+}
+
+/* List */
+.card ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+.card ul li {
+    padding: 6px 0;
+    color: #444;
+    border-bottom: 1px solid #eee;
+}
+
+/* Button */
+button {
+    background: #4f46e5;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3730a3;
+}

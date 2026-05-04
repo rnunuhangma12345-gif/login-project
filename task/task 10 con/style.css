@@ -1,0 +1,162 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f0f2f5;
+}
+
+/* TOPBAR */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 8px 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 30px;
+  color: #1877f2;
+  margin-right: 10px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+}
+
+.left input {
+  padding: 7px 12px;
+  border-radius: 20px;
+  border: none;
+  background: #f0f2f5;
+}
+
+/* CENTER NAV */
+.center {
+  display: flex;
+  gap: 20px;
+}
+
+.nav {
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: #65676b;
+  cursor: pointer;
+}
+
+.nav:hover {
+  background: #f0f2f5;
+}
+
+.nav.active {
+  color: #1877f2;
+  border-bottom: 3px solid #1877f2;
+}
+
+/* RIGHT */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon {
+  background: #e4e6eb;
+  padding: 8px;
+  border-radius: 50%;
+}
+
+/* LAYOUT */
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* SIDEBARS */
+.left-sidebar,
+.right-sidebar {
+  width: 260px;
+  padding: 10px;
+}
+
+.feed {
+  width: 500px;
+  margin: 0 20px;
+}
+
+/* ITEMS */
+.item {
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.item:hover {
+  background: #e4e6eb;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.see-more {
+  margin: 10px 0;
+  padding: 8px;
+  background: #e4e6eb;
+  border-radius: 8px;
+}
+
+/* STORIES */
+.stories {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.story {
+  width: 90px;
+  height: 140px;
+  background: #ddd;
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  font-size: 12px;
+}
+
+.story.add {
+  background: white;
+  border: 1px solid #ccc;
+}
+
+/* CARDS */
+.card {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* POST BOX */
+.post-box input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  background: #f0f2f5;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  margin-top: 8px;
+  border-radius: 8px;
+}

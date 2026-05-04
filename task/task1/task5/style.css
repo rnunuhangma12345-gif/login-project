@@ -1,0 +1,79 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* body */
+body{
+    font-family: Arial, sans-serif;
+    background: lightgray;
+}
+/* Navbar */
+navbar{
+    background: black;
+    padding: 12px;
+    text-align: center;
+
+}
+navbar a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+navbar a:hover{
+    color: orange;
+}
+
+/* Headings */
+h1, h2, h3{
+    text-align: center;
+    margin: 20px;
+
+}
+/* Container */
+container{
+    width: 90%;
+    margin: auto;
+
+}
+/* product box */
+product-box{
+    border: 1px solid black;
+    background: white;
+    padding: 15px;
+    margin: 20px;
+    text-align: center;
+}
+/* Bottons */
+button, input[type="submit"]{
+    background: orange;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+button:hover, input[type="submit"]:hover{
+    background: darkorange;
+}
+/* From= */
+from{
+    background: white;
+    padding: 20px;
+    width: 300px;
+    margin: 30px;
+    border: 1px solid gray;
+}
+input{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+
+}
+/* product layout */
+products{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}

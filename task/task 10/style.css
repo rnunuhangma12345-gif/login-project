@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f0f2f5;
+}
+
+/* Top Bar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.topbar input {
+  padding: 5px 10px;
+  width: 200px;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  padding: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 25%;
+  padding: 10px;
+}
+
+.sidebar.left {
+  border-right: 1px solid #ddd;
+}
+
+.sidebar.right {
+  border-left: 1px solid #ddd;
+}
+
+/* Feed */
+.feed {
+  width: 50%;
+  padding: 0 20px;
+}
+
+/* Stories */
+.stories {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.story {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1;
+  text-align: center;
+}
+
+/* Post Box */
+.post-box {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.post-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.post-actions {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+/* Post */
+.post {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.post img {
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 10px;
+}
