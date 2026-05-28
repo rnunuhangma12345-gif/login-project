@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    function userAuthenticate(username, password) {
+
+    // checking username
+    if (username === undefined || password === undefined) {
+        console.log("Username or password missing");
+        return;
+    }
+
+    // demo login data
+    const correctUsername = "Ram";
+    const correctPassword = "12345";
+
+    // checking login
+    if (username === correctUsername && password === correctPassword) {
+        console.log(`${username} successfully logged in`);
+    } else {
+        console.log("Invalid username or password");
+    }
+}
+
+// function call
+userAuthenticate("Ram", "12345");
+function authentication(username, password){
+
+    const dbUsername = "Ram";
+    const dbPassword = "12345";
+
+    if(username === dbUsername && password === dbPassword){
+        console.log(`${username} login successful`);
+    } else{
+        console.log("Invalid username or password");
+    }
+}
+
+authentication("Ram", "12345");
+</body>
+</html>

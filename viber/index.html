@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viber UI Clone</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial;
+    background-color:rgb(240,240,240);
+}
+
+.main{
+    display:flex;
+    height:100vh;
+}
+
+/* LEFT SIDE */
+
+.left{
+    width:25%;
+    background-color:white;
+    border-right:1px solid rgb(220,220,220);
+}
+
+.search{
+    padding:15px;
+}
+
+.search input{
+    width:90%;
+    padding:10px;
+    border:none;
+    border-radius:20px;
+    background-color:rgb(240,240,240);
+}
+
+.chat{
+    display:flex;
+    align-items:center;
+    padding:12px;
+    cursor:pointer;
+}
+
+.chat:hover{
+    background-color:rgb(245,245,245);
+}
+
+.chat img{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    margin-right:10px;
+}
+
+.chat-name{
+    font-size:15px;
+    font-weight:bold;
+}
+
+.chat-msg{
+    font-size:12px;
+    color:rgb(120,120,120);
+}
+
+/* CENTER */
+
+.center{
+    width:50%;
+    display:flex;
+    flex-direction:column;
+}
+
+/* TOP BAR */
+
+.top{
+    height:70px;
+    background-color:white;
+    border-bottom:1px solid rgb(220,220,220);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding-left:20px;
+    padding-right:20px;
+}
+
+.group{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.members{
+    font-size:13px;
+    color:rgb(120,120,120);
+}
+
+.icons{
+    font-size:22px;
+}
+
+/* MESSAGES */
+
+.messages{
+    flex:1;
+    padding:20px;
+    overflow-y:auto;
+    background-color:rgb(248,248,248);
+}
+
+.message{
+    max-width:60%;
+    padding:12px;
+    margin-bottom:15px;
+    border-radius:15px;
+    font-size:14px;
+}
+
+.left-msg{
+    background-color:white;
+}
+
+.right-msg{
+    background-color:rgb(115,96,242);
+    color:white;
+    margin-left:auto;
+}
+
+/* INPUT */
+
+.input{
+    height:70px;
+    background-color:white;
+    border-top:1px solid rgb(220,220,220);
+    display:flex;
+    align-items:center;
+    padding-left:15px;
+    padding-right:15px;
+}
+
+.input input{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:20px;
+    background-color:rgb(240,240,240);
+}
+
+.send{
+    margin-left:10px;
+    background-color:rgb(115,96,242);
+    color:white;
+    border:none;
+    padding:12px 18px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+/* RIGHT SIDE */
+
+.right{
+    width:25%;
+    background-color:white;
+    border-left:1px solid rgb(220,220,220);
+    padding:20px;
+}
+
+.profile{
+    text-align:center;
+}
+
+.profile img{
+    width:90px;
+    height:90px;
+    border-radius:20px;
+}
+
+.group-name{
+    margin-top:10px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.media-title{
+    margin-top:30px;
+    margin-bottom:10px;
+    font-size:15px;
+    font-weight:bold;
+}
+
+.media{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+}
+
+.box{
+    height:80px;
+    background-color:rgb(220,220,220);
+    border-radius:10px;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="main">
+
+    <!-- LEFT -->
+
+    <div class="left">
+
+        <div class="search">
+            <input type="text" placeholder="Search">
+        </div>
+
+        <div class="chat">
+            <img src="">
+            <div>
+                <div class="chat-name">Ayuu</div>
+                <div class="chat-msg">Photo message</div>
+            </div>
+        </div>
+
+        <div class="chat">
+            <img src="">
+            <div>
+                <div class="chat-name">Unofficial</div>
+                <div class="chat-msg">File message</div>
+            </div>
+        </div>
+
+        <div class="chat">
+            <img src="">
+            <div>
+                <div class="chat-name">Rita</div>
+                <div class="chat-msg">okay okay</div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- CENTER -->
+
+    <div class="center">
+
+        <div class="top">
+
+            <div>
+                <div class="group">Unofficial </div>
+                <div class="members">47 participants</div>
+            </div>
+
+            <div class="icons">
+                
+            </div>
+
+        </div>
+
+        <div class="messages">
+
+            <div class="message left-msg">
+                Hello everyone 
+            </div>
+
+            <div class="message right-msg">
+                Hi bro
+            </div>
+
+            <div class="message left-msg">
+                PDF uploaded
+            </div>
+
+            <div class="message right-msg">
+                Okay thanks
+            </div>
+
+        </div>
+
+        <div class="input">
+
+            <input type="text" placeholder="Type a message">
+
+            <button class="send">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="right">
+
+        <div class="profile">
+
+            <img src="">
+
+            <div class="group-name">
+                Unofficial 
+
+            </div>
+
+            <div class="members">
+                47 participants
+            </div>
+
+        </div>
+
+        <div class="media-title">
+            Media
+        </div>
+
+        <div class="media">
+
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

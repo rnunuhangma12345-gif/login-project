@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova AI Store</title>
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ICONS -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            background:#0a0a0a;
+            color:white;
+        }
+
+        /* NAVBAR */
+
+        nav{
+            width:100%;
+            padding:20px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            position:sticky;
+            top:0;
+            z-index:100;
+            background:#111;
+            box-shadow:0 0 10px rgba(0,0,0,0.5);
+        }
+
+        .logo{
+            font-size:2rem;
+            font-weight:700;
+            color:royalblue;
+        }
+
+        .nav-right{
+            display:flex;
+            align-items:center;
+            gap:20px;
+        }
+
+        .search-box{
+            position:relative;
+        }
+
+        .search-box input{
+            padding:12px 45px 12px 15px;
+            width:280px;
+            border:none;
+            border-radius:30px;
+            outline:none;
+            background:#1d1d1d;
+            color:white;
+        }
+
+        .search-box i{
+            position:absolute;
+            right:15px;
+            top:50%;
+            transform:translateY(-50%);
+            color:gray;
+        }
+
+        .cart{
+            font-size:2rem;
+            cursor:pointer;
+            color:white;
+        }
+
+        /* HERO SECTION */
+
+        .hero{
+            min-height:80vh;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:60px 8%;
+            gap:50px;
+        }
+
+        .hero-text h1{
+            font-size:4rem;
+            line-height:1.2;
+            margin-bottom:20px;
+        }
+
+        .hero-text span{
+            color:royalblue;
+        }
+
+        .hero-text p{
+            color:#bbb;
+            margin-bottom:30px;
+            max-width:500px;
+        }
+
+        .hero-btn{
+            padding:14px 35px;
+            background:royalblue;
+            color:white;
+            border:none;
+            border-radius:30px;
+            cursor:pointer;
+            transition:0.3s;
+            font-size:1rem;
+        }
+
+        .hero-btn:hover{
+            transform:scale(1.05);
+            box-shadow:0 0 20px royalblue;
+        }
+
+        .hero img{
+            width:450px;
+            animation:float 3s ease-in-out infinite;
+        }
+
+        @keyframes float{
+            0%{
+                transform:translateY(0px);
+            }
+            50%{
+                transform:translateY(-15px);
+            }
+            100%{
+                transform:translateY(0px);
+            }
+        }
+
+        /* SECTION TITLE */
+
+        .title{
+            text-align:center;
+            font-size:2.5rem;
+            margin:40px 0;
+        }
+
+        .title span{
+            color:royalblue;
+        }
+
+        /* PRODUCTS */
+
+        .products{
+            padding:20px 8% 80px;
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+            gap:2rem;
+        }
+
+        /* CARD */
+
+        .card{
+            background:#151515;
+            border-radius:20px;
+            overflow:hidden;
+            transition:0.4s ease;
+            position:relative;
+            border:1px solid transparent;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+            border:1px solid royalblue;
+            box-shadow:0 0 25px rgba(65,105,225,0.5);
+        }
+
+        .card img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .card-content{
+            padding:20px;
+        }
+
+        .card-content h2{
+            margin-bottom:10px;
+            font-size:1.5rem;
+        }
+
+        .desc{
+            color:#aaa;
+            font-size:0.9rem;
+            margin-bottom:15px;
+        }
+
+        .price-row{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .price{
+            color:lightgreen;
+            font-size:1.4rem;
+            font-weight:600;
+        }
+
+        .buy-btn{
+            padding:10px 18px;
+            border:none;
+            background:royalblue;
+            color:white;
+            border-radius:8px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .buy-btn:hover{
+            background:#2952cc;
+        }
+
+        /* FOOTER */
+
+        footer{
+            text-align:center;
+            padding:30px;
+            background:#111;
+            color:#888;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:900px){
+
+            .hero{
+                flex-direction:column;
+                text-align:center;
+            }
+
+            .hero img{
+                width:100%;
+                max-width:400px;
+            }
+
+            .hero-text h1{
+                font-size:3rem;
+            }
+        }
+
+        @media(max-width:600px){
+
+            nav{
+                flex-direction:column;
+                gap:20px;
+            }
+
+            .search-box input{
+                width:100%;
+            }
+
+            .hero-text h1{
+                font-size:2.4rem;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <div class="logo">Zyvora</div>
+
+        <div class="nav-right">
+
+            <div class="search-box">
+                <input type="text" placeholder="Search products..." id="search">
+                <i class='bx bx-search'></i>
+            </div>
+
+            <i class='bx bx-cart cart'></i>
+
+        </div>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>Discover Future <span>AI Gadgets</span></h1>
+
+            <p>
+                Premium smart devices designed with AI innovation, modern technology, and futuristic experiences.
+            </p>
+
+            <button class="hero-btn">Shop Now</button>
+
+        </div>
+
+        <img src="https://cdn-icons-png.flaticon.com/512/8637/8637099.png">
+
+    </section>
+
+    <!-- TITLE -->
+
+    <h1 class="title">Trending <span>Products</span></h1>
+
+    <!-- PRODUCTS -->
+
+    <div class="products"></div>
+
+    <!-- FOOTER -->
+
+    <footer>
+        © 2026 Nova AI Store | Designed by You
+    </footer>
+
+    <script>
+
+        const products = [
+
+            {
+                id:1,
+                name:"AI Headphones",
+                price:"$120",
+                desc:"Smart noise cancellation with futuristic sound.",
+                image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+            },
+
+            {
+                id:2,
+                name:"Gaming Laptop",
+                price:"$999",
+                desc:"Ultra performance laptop for creators and gamers.",
+                image:"https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500"
+            },
+
+            {
+                id:3,
+                name:"Smart Watch",
+                price:"$250",
+                desc:"Track health and AI powered daily activities.",
+                image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+            },
+
+            {
+                id:4,
+                name:"AI Speaker",
+                price:"$180",
+                desc:"Voice assistant with immersive smart sound.",
+                image:"https://images.unsplash.com/photo-1585386959984-a41552231658?w=500"
+            },
+
+            {
+                id:5,
+                name:"VR Headset",
+                price:"$450",
+                desc:"Experience next generation virtual reality.",
+                image:"https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?w=500"
+            },
+
+            {
+                id:6,
+                name:"Smart Camera",
+                price:"$320",
+                desc:"AI powered photography with ultra HD quality.",
+                image:"https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500"
+            }
+
+        ];
+
+        const productsContainer = document.querySelector(".products");
+
+        function displayProducts(items){
+
+            productsContainer.innerHTML = items.map(product =>
+
+                `
+
+                <div class="card">
+
+                    <img src="${product.image}">
+
+                    <div class="card-content">
+
+                        <h2>${product.name}</h2>
+
+                        <p class="desc">${product.desc}</p>
+
+                        <div class="price-row">
+
+                            <p class="price">${product.price}</p>
+
+                            <button class="buy-btn">Buy Now</button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                `
+
+            ).join("");
+
+        }
+
+        displayProducts(products);
+
+        // SEARCH
+
+        const search = document.getElementById("search");
+
+        search.addEventListener("keyup", () => {
+
+            const value = search.value.toLowerCase();
+
+            const filtered = products.filter(product =>
+
+                product.name.toLowerCase().includes(value)
+
+            );
+
+            displayProducts(filtered);
+
+        });
+
+    </script>
+
+</body>
+</html>

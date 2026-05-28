@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+<body class="bg-white text-gray-800">
+    <!-- HEADER -->
+  <header class="border-b">
+
+    <!-- Top Bar -->
+    <div class="max-w-7xl mx-auto px-6 py-6 flex items-center justify-between">
+
+      <!-- Social Icons -->
+      <div class="flex gap-5 text-gray-600 text-sm">
+        <i class="fab fa-facebook-f hover:text-black cursor-pointer"></i>
+        <i class="fab fa-twitter hover:text-black cursor-pointer"></i>
+        <i class="fab fa-pinterest-p hover:text-black cursor-pointer"></i>
+        <i class="fab fa-instagram hover:text-black cursor-pointer"></i>
+      </div>
+
+      <!-- Logo -->
+      <h1 class="text-5xl font-light tracking-widest">
+        LetsBlog
+      </h1>
+
+      <!-- Button -->
+      <button class="border px-5 py-2 text-sm hover:bg-black hover:text-white transition">
+        Purchase
+      </button>
+
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="border-t border-gray-200">
+
+      <ul class="flex justify-center gap-10 py-5 uppercase text-sm tracking-wider">
+
+        <li class="hover:text-gray-500 cursor-pointer">Home</li>
+        <li class="hover:text-gray-500 cursor-pointer">Single Posts</li>
+        <li class="hover:text-gray-500 cursor-pointer">Pages</li>
+        <li class="hover:text-gray-500 cursor-pointer">Category</li>
+        <li class="hover:text-gray-500 cursor-pointer">About</li>
+        <li class="hover:text-gray-500 cursor-pointer">Contact</li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <!-- MAIN SECTION -->
+  <section class="max-w-7xl mx-auto px-6 py-10">
+
+    <div class="grid grid-cols-1 lg:grid-cols-4 gap-10">
+
+      <!-- LEFT SIDE -->
+      <div class="lg:col-span-3">
+
+        <!-- HERO IMAGE -->
+        <div class="relative overflow-hidden">
+
+          <img
+            src="https://images.unsplash.com/photo-1490818387583-1baba5e638af?q=80&w=1200&auto=format&fit=crop"
+            class="w-full h-[600px] object-cover"
+          />
+
+          <!-- Overlay -->
+          <div class="absolute inset-0 bg-black/30 flex items-end">
+
+            <div class="text-white p-10">
+
+              <p class="text-sm mb-2">
+                July 22, 2025
+              </p>
+
+              <h2 class="text-5xl font-semibold">
+                TOP 10 INGREDIENTS
+              </h2>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- BLOG POSTS -->
+        <div class="grid md:grid-cols-2 gap-8 mt-12">
+
+          <!-- CARD 1 -->
+          <div>
+
+            <img
+              src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=800&auto=format&fit=crop"
+              class="w-full h-72 object-cover"
+            />
+
+            <div class="mt-5">
+
+              <p class="text-sm text-gray-500">
+                Fashion
+              </p>
+
+              <h3 class="text-2xl font-semibold mt-2">
+                Beauty Fashion Tips
+              </h3>
+
+              <p class="text-gray-600 mt-3 leading-7">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Similique voluptatem quisquam.
+              </p>
+
+            </div>
+
+          </div>
+
+          <!-- CARD 2 -->
+          <div>
+
+            <img
+              src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=800&auto=format&fit=crop"
+              class="w-full h-72 object-cover"
+            />
+
+            <div class="mt-5">
+
+              <p class="text-sm text-gray-500">
+                Lifestyle
+              </p>
+
+              <h3 class="text-2xl font-semibold mt-2">
+                Minimal Lifestyle
+              </h3>
+
+              <p class="text-gray-600 mt-3 leading-7">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Similique voluptatem quisquam.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="space-y-8">
+
+        <!-- Sidebar Card -->
+        <div class="border p-4">
+
+          <img
+            src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=600&auto=format&fit=crop"
+            class="w-full h-48 object-cover"
+          />
+
+          <h3 class="text-lg font-semibold mt-4">
+            Beauty Article
+          </h3>
+
+          <p class="text-gray-600 mt-2 text-sm leading-6">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </p>
+
+        </div>
+
+        <!-- Sidebar Card -->
+        <div class="border p-4">
+
+          <img
+            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=600&auto=format&fit=crop"
+            class="w-full h-48 object-cover"
+          />
+
+          <h3 class="text-lg font-semibold mt-4">
+            Fashion Trends
+          </h3>
+
+          <p class="text-gray-600 mt-2 text-sm leading-6">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </p>
+
+        </div>
+
+      </aside>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t mt-20">
+
+    <div class="max-w-7xl mx-auto px-6 py-10 text-center">
+
+      <h2 class="text-3xl font-light tracking-widest">
+        LetsBlog
+      </h2>
+
+      <p class="text-gray-500 mt-4">
+        © 2025 All Rights Reserved
+      </p>
+
+    </div>
+
+  </footer>
+
+
+
+    
+</body>
+</html>
